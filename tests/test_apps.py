@@ -257,7 +257,8 @@ def test_train_checkpoint_options_in_cli_help():
     result = runner.invoke(
         ta.TorchApp().tools_app,
         ["train", "--help"],
-        env={"COLUMNS": "200"},
+        # Override cluey's default TERM=dumb: on CI, Typer forces a terminal and Rich then fixes a dumb terminal at 80 columns, ignoring COLUMNS
+        env={"COLUMNS": "200", "TERM": "xterm"},
     )
     assert result.exit_code == 0
     output = re.sub(r"\x1b\[[0-9;]*m", "", result.output)  # strip ANSI colour codes added on CI
