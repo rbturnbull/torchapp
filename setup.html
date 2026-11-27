@@ -105,16 +105,16 @@
 </pre></div>
 </div>
 <p>This will use the template from the torchapp-cookiecutter repository on Github. If you wish to create your own template, feel free to fork that repository and use the new URL as the command-line argument.</p>
-<p>The dependency management is handled using Poetry. Install Poetry using the <a class="reference external" href="https://python-poetry.org/docs/#installation">instructions</a>.
+<p>The dependency management is handled using uv. Install uv using the <a class="reference external" href="https://docs.astral.sh/uv/getting-started/installation/">instructions</a>.
 Then to install the dependencies, run:</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>poetry<span class="w"> </span>install
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>uv<span class="w"> </span>sync
 </pre></div>
 </div>
 <p>Enter the virtual environment with:</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>poetry<span class="w"> </span>env<span class="w"> </span>activate
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="nb">source</span><span class="w"> </span>.venv/bin/activate
 </pre></div>
 </div>
-<p>The command-line utility should be installed to your path automatically in that environment.</p>
+<p>The command-line utility should be installed to your path automatically in that environment. You can also run it without activating the environment by prefixing commands with <code class="docutils literal notranslate"><span class="pre">uv</span> <span class="pre">run</span></code>.</p>
 <section id="automatic-generation-reference">
 <h3>Automatic Generation Reference<a class="headerlink" href="#automatic-generation-reference" title="Link to this heading"></a></h3>
 </section>
