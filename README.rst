@@ -259,10 +259,11 @@ Predictions are made by simply calling the app object.
 Command-Line Interface
 =======================
 
-Command-line interfaces are created simply by using the Poetry package management tool. Just add line like this in :code:`pyproject.toml` (assuming your package is called ``iris``):
+Command-line interfaces are created simply by adding entry points to the ``[project.scripts]`` section of :code:`pyproject.toml` (assuming your package is called ``iris``):
 
 .. code-block:: toml
 
+    [project.scripts]
     iris = "iris.apps:IrisApp.main"
     iris-tools = "iris.apps:IrisApp.tools"
 

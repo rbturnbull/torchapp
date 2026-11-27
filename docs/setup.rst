@@ -51,11 +51,11 @@ Manual Setup
 
 You can use TorchApp in an existing project, by following these steps.
 
-If you are using the poetry dependency management system, the install the app like this:
+If you are using uv for dependency management, then install the app like this:
 
 .. code:: bash
 
-    poetry add git+https://github.com/rbturnbull/torchapp.git
+    uv add git+https://github.com/rbturnbull/torchapp.git
 
 If using pip then:
 
@@ -87,12 +87,11 @@ If you are using a file as the main script then instantiate the app and call the
     if __name__ == "__main__":
         MyApp().main()
 
-If you wish to include the app in a Python package, it is easiest to use the Poetry dependency management system. 
-In the ``pyproject.toml`` file add the main method of your app to the scripts section like this:
+If you wish to include the app in a Python package, add the main method of your app to the scripts section of the ``pyproject.toml`` file like this:
 
 .. code:: toml
 
-    [tool.poetry.scripts]
+    [project.scripts]
     myapp = "path.to.script:MyApp.main"
     myapp-tools = "path.to.script:MyApp.tools"
 
@@ -101,7 +100,7 @@ and the subclass of TorchApp was called ``LogisticApp``, then the following shou
 
 .. code:: toml
 
-    [tool.poetry.scripts]
+    [project.scripts]
     logistic = "logistic.apps:LogisticApp.main"
     logistic-tools = "logistic.apps:LogisticApp.tools"
 

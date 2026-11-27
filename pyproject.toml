@@ -4,6 +4,7 @@ version = "0.6.0"
 description = "A wrapper for PyTorch projects to create easy command-line interfaces and manage hyper-parameter tuning."
 authors = [{ name = "Robert Turnbull", email = "robert.turnbull@unimelb.edu.au" }]
 license = "Apache-2.0"
+license-files = ["LICENSE"]
 readme = "README.rst"
 requires-python = ">=3.10,<3.16"
 keywords = ["PyTorch", "pytorch", "deep learning", "command-line interface"]
@@ -77,9 +78,6 @@ dev = [
     "sphinx-click @ git+https://github.com/rbturnbull/sphinx-click.git",
 ]
 
-[tool.poetry]
-requires-poetry = ">=2.0"
-
 [tool.black]
 line-length = 120
 skip_string_normalization = true
@@ -91,5 +89,8 @@ testpaths = [
 ]
 
 [build-system]
-requires = ["poetry-core>=2.0.0,<3.0.0"]
-build-backend = "poetry.core.masonry.api"
+requires = ["uv_build>=0.9.0,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = ""
