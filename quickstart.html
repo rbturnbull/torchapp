@@ -289,8 +289,9 @@ You can add parameter values with typing hints in the function signature and the
 </section>
 <section id="command-line-interface">
 <h2>Command-Line Interface<a class="headerlink" href="#command-line-interface" title="Link to this heading"></a></h2>
-<p>Command-line interfaces are created simply by using the Poetry package management tool. Just add line like this in <code class="code docutils literal notranslate"><span class="pre">pyproject.toml</span></code> (assuming your package is called <code class="docutils literal notranslate"><span class="pre">iris</span></code>):</p>
-<div class="highlight-toml notranslate"><div class="highlight"><pre><span></span><span class="n">iris</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"iris.apps:IrisApp.main"</span>
+<p>Command-line interfaces are created simply by adding entry points to the <code class="docutils literal notranslate"><span class="pre">[project.scripts]</span></code> section of <code class="code docutils literal notranslate"><span class="pre">pyproject.toml</span></code> (assuming your package is called <code class="docutils literal notranslate"><span class="pre">iris</span></code>):</p>
+<div class="highlight-toml notranslate"><div class="highlight"><pre><span></span><span class="k">[project.scripts]</span>
+<span class="n">iris</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"iris.apps:IrisApp.main"</span>
 <span class="n">iris-tools</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"iris.apps:IrisApp.tools"</span>
 </pre></div>
 </div>
