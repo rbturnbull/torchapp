@@ -23,20 +23,20 @@ This will use the template that comes with your torchapp installation. If you wi
 
 This will use the template from the torchapp-cookiecutter repository on Github. If you wish to create your own template, feel free to fork that repository and use the new URL as the command-line argument.
 
-The dependency management is handled using Poetry. Install Poetry using the `instructions <https://python-poetry.org/docs/#installation>`_.
+The dependency management is handled using uv. Install uv using the `instructions <https://docs.astral.sh/uv/getting-started/installation/>`_.
 Then to install the dependencies, run:
 
 .. code:: bash
 
-    poetry install
+    uv sync
 
 Enter the virtual environment with:
 
 .. code:: bash
 
-    poetry env activate
+    source .venv/bin/activate
 
-The command-line utility should be installed to your path automatically in that environment.
+The command-line utility should be installed to your path automatically in that environment. You can also run it without activating the environment by prefixing commands with ``uv run``.
 
 Automatic Generation Reference
 ------------------------------
